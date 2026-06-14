@@ -1,0 +1,140 @@
+.site-header {
+  background: var(--color-white);
+  position: sticky;
+  top: 0;
+  z-index: 900;
+}
+
+.topbar {
+  align-items: center;
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+  display: flex;
+  font-size: 0.8rem;
+  justify-content: space-between;
+  padding: 7px clamp(16px, 5vw, 64px);
+}
+
+.topbar-group {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+}
+
+.topbar span {
+  align-items: center;
+  display: inline-flex;
+  gap: 6px;
+}
+
+.navbar {
+  align-items: center;
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-line);
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  height: 72px;
+  justify-content: space-between;
+  padding: 0 clamp(16px, 5vw, 64px);
+  position: relative;
+}
+
+.navbar-menu {
+  align-items: center;
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navbar-menu a {
+  color: var(--color-black);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.navbar-menu a:hover,
+.navbar-menu a:focus,
+.navbar-menu a.active {
+  color: var(--color-primary);
+}
+
+.navbar-toggle {
+  background: transparent;
+  border: 0;
+  color: var(--color-black);
+  display: none;
+  font-size: 1.45rem;
+}
+
+.footer {
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+}
+
+.footer-inner {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 1fr 1.1fr 1fr;
+  margin: 0 auto;
+  max-width: var(--container);
+  padding: 46px 24px;
+}
+
+.footer h2 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.footer-inner p {
+  align-items: center;
+  color: rgba(255, 255, 255, 0.86);
+  display: flex;
+  gap: 9px;
+}
+
+.footer-brand {
+  align-items: center;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.footer-logo {
+  display: block;
+  height: auto;
+  margin-bottom: 14px;
+  max-width: 260px;
+  width: 100%;
+}
+
+.footer-brand-text {
+  color: rgba(255, 255, 255, 0.92);
+  display: block;
+  line-height: 1.7;
+  margin: 0 auto;
+  max-width: 360px;
+  text-align: center;
+}
+
+.footer-promo {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 10px;
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  max-width: 300px;
+  padding: 12px;
+}
+
+.footer .footer-bottom {
+  background: var(--color-white);
+  border-top: 1px solid var(--color-line);
+  color: var(--color-black);
+  display: flex;
+  font-size: 0.82rem;
+  justify-content: center;
+  padding: 14px 16px;
+}

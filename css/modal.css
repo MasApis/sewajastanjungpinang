@@ -1,0 +1,264 @@
+.modal-produk {
+  display: none;
+  inset: 0;
+  position: fixed;
+  z-index: 9999;
+}
+
+.modal-produk.open {
+  display: block;
+}
+
+.modal-backdrop {
+  background: rgba(0, 0, 0, 0.68);
+  inset: 0;
+  position: absolute;
+}
+
+.modal-panel {
+  background: var(--color-white);
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  left: 50%;
+  max-height: min(92vh, 860px);
+  max-width: 1040px;
+  overflow: auto;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(92vw, 1040px);
+}
+
+.modal-header {
+  border-bottom: 1px solid var(--color-line);
+  padding: 22px 70px 18px;
+  position: relative;
+  text-align: center;
+}
+
+.modal-header h2 {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  line-height: 1.1;
+}
+
+.modal-header h2::after {
+  background: var(--color-primary);
+  border-radius: 999px;
+  content: '';
+  display: block;
+  height: 4px;
+  margin: 8px auto 0;
+  width: 80px;
+}
+
+.modal-close {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  color: var(--color-black);
+  display: inline-flex;
+  font-size: 2.25rem;
+  font-weight: 800;
+  height: 48px;
+  justify-content: center;
+  position: absolute;
+  right: 18px;
+  top: 16px;
+  width: 48px;
+}
+
+.modal-close:hover,
+.modal-close:focus {
+  background: var(--color-soft);
+}
+
+.modal-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 0.95fr);
+}
+
+.modal-gallery {
+  align-items: center;
+  background: #f8f5f2;
+  display: flex;
+  gap: 0;
+  padding: 32px 0;
+  position: relative;
+}
+
+.modal-gallery-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 12px;
+}
+
+.modal-image {
+  align-items: center;
+  aspect-ratio: 1 / 0.9;
+  background: var(--color-white);
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.modal-image img {
+  height: 100%;
+  object-fit: contain;
+  padding: 12px;
+  width: 100%;
+}
+
+.modal-thumbs {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.modal-thumb {
+  background: var(--color-white);
+  border: 3px solid transparent;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 0;
+}
+
+.modal-thumb[aria-selected='true'],
+.modal-thumb:hover,
+.modal-thumb:focus {
+  border-color: var(--color-primary);
+}
+
+.modal-thumb img {
+  aspect-ratio: 1 / 0.72;
+  height: 100%;
+  object-fit: contain;
+  padding: 4px;
+  width: 100%;
+}
+
+.modal-nav {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  color: var(--color-black);
+  display: inline-flex;
+  flex-shrink: 0;
+  font-size: 1.8rem;
+  height: 42px;
+  justify-content: center;
+  margin: 0 8px;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  width: 42px;
+  z-index: 2;
+}
+
+.modal-nav:hover,
+.modal-nav:focus {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.modal-nav-prev {
+  margin-left: 12px;
+}
+
+.modal-nav-next {
+  margin-right: 12px;
+}
+
+.modal-info {
+  padding: 34px 36px;
+  text-align: left;
+}
+
+.modal-info h3 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height: 1.16;
+  margin-bottom: 20px;
+}
+
+.produk-meta {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.produk-meta div {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 96px 1fr;
+}
+
+.produk-meta dt {
+  font-weight: 800;
+}
+
+.produk-meta dt::after {
+  content: ' :';
+  float: right;
+}
+
+.produk-meta dd {
+  margin: 0;
+}
+
+#modal-price {
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.modal-info hr {
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  margin: 16px 0;
+}
+
+.modal-info h4 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.modal-info p {
+  color: var(--color-gray);
+  margin-bottom: 18px;
+}
+
+.modal-fields {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 24px;
+}
+
+.modal-fields label {
+  color: var(--color-black);
+  display: grid;
+  font-size: 0.9rem;
+  font-weight: 800;
+  gap: 6px;
+}
+
+.modal-fields select {
+  background: var(--color-white);
+  border: 2px solid var(--color-line);
+  border-radius: 8px;
+  color: var(--color-black);
+  min-height: 42px;
+  padding: 8px 10px;
+  width: 100%;
+}
+
+.modal-fields select:focus {
+  border-color: var(--color-primary);
+  outline: 2px solid rgba(185, 28, 28, 0.16);
+}

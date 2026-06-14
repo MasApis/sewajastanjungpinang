@@ -1,0 +1,547 @@
+.hero {
+  background: var(--color-cream);
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  min-height: 700px;
+  overflow: hidden;
+}
+
+.hero-content {
+  align-self: center;
+  padding: clamp(42px, 6vw, 72px) clamp(24px, 6vw, 70px);
+}
+
+.hero h1,
+.tentang-section h2,
+.cara-sewa-section h2,
+.produk-section h2,
+.faq-section h2,
+.testimoni-section h2 {
+  color: var(--color-black);
+  font-family: var(--font-heading);
+  font-weight: 900;
+  line-height: 1.14;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 4.4rem);
+  margin-top: 12px;
+}
+
+.hero h1 span,
+.produk-section h2 span {
+  color: var(--color-primary);
+}
+
+.hero-description {
+  color: #343434;
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin: 18px 0 24px;
+  max-width: 470px;
+}
+
+.hero-action {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hero-image {
+  min-height: 360px;
+  position: relative;
+}
+
+.hero-image::before {
+  background: linear-gradient(to right, var(--color-cream), rgba(245, 239, 230, 0));
+  content: '';
+  inset: 0 auto 0 0;
+  position: absolute;
+  width: 35%;
+  z-index: 1;
+}
+
+.hero-image img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.tentang-section {
+  background: var(--color-white);
+  padding: 28px clamp(20px, 6vw, 70px) 0;
+}
+
+.tentang-section .section-label {
+  margin: 0 auto;
+  max-width: var(--container);
+  padding: 0;
+}
+
+.tentang-grid {
+  align-items: start;
+  display: grid;
+  gap: 44px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+  margin: 0 auto;
+  max-width: var(--container);
+}
+
+.tentang-content {
+  padding: 0;
+}
+
+.tentang-section h2,
+.cara-sewa-section h2,
+.produk-section h2,
+.faq-section h2,
+.testimoni-section h2 {
+  font-size: clamp(1.85rem, 3vw, 2.7rem);
+}
+
+.tentang-content > p {
+  color: var(--color-black);
+  font-weight: 600;
+  margin: 14px 0 28px;
+  max-width: 560px;
+}
+
+.fitur-list {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 34px;
+}
+
+.fitur-card {
+  text-align: center;
+}
+
+.fitur-card i {
+  color: var(--color-primary);
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.fitur-card h3 {
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  line-height: 1.25;
+}
+
+.fitur-card p {
+  color: var(--color-black);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 4px;
+}
+
+.tentang-media {
+  align-items: stretch;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
+  min-height: 330px;
+  padding: 0;
+}
+
+.tentang-media img {
+  border-radius: 16px 0 0 16px;
+  height: 100%;
+  min-height: 330px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.visi-misi-card {
+  background: var(--color-primary);
+  border-radius: 0 16px 16px 0;
+  color: var(--color-white);
+  display: grid;
+  gap: 22px;
+  padding: 32px 28px;
+}
+
+.visi-misi-card article {
+  display: flex;
+  gap: 16px;
+}
+
+.visi-misi-card i {
+  align-items: center;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  display: inline-flex;
+  flex: 0 0 42px;
+  height: 42px;
+  justify-content: center;
+}
+
+.visi-misi-card h3 {
+  font-size: 1rem;
+}
+
+.visi-misi-card p {
+  font-weight: 700;
+}
+
+.visi-misi-card hr {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.cara-sewa-section,
+.produk-section,
+.faq-section,
+.testimoni-section {
+  padding: clamp(44px, 7vw, 72px) clamp(20px, 6vw, 70px);
+  text-align: center;
+}
+
+.cara-sewa-section,
+.faq-section,
+.testimoni-section {
+  background: var(--color-white);
+}
+
+.langkah-sewa-list {
+  align-items: center;
+  background: var(--color-soft);
+  border-radius: 14px;
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 1050px;
+  padding: 26px 28px;
+}
+
+.langkah-card {
+  align-items: center;
+  display: grid;
+  justify-items: center;
+  max-width: 170px;
+  position: relative;
+}
+
+.langkah-number {
+  align-items: center;
+  background: var(--color-primary);
+  border: 3px solid var(--color-white);
+  border-radius: 50%;
+  color: var(--color-white);
+  display: inline-flex;
+  font-size: 0.8rem;
+  font-weight: 800;
+  height: 28px;
+  justify-content: center;
+  position: absolute;
+  right: 34px;
+  top: -8px;
+  width: 28px;
+}
+
+.langkah-card i {
+  align-items: center;
+  background: var(--color-white);
+  border: 2px solid var(--color-line);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  color: var(--color-primary);
+  display: inline-flex;
+  font-size: 1.65rem;
+  height: 72px;
+  justify-content: center;
+  margin-bottom: 12px;
+  width: 72px;
+}
+
+.langkah-card h3 {
+  font-size: 0.96rem;
+}
+
+.langkah-card p {
+  color: var(--color-black);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.langkah-arrow {
+  color: var(--color-primary);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.produk-section {
+  background: var(--color-soft);
+}
+
+.produk-footer {
+  margin-top: 28px;
+}
+
+.faq-grid {
+  display: grid;
+  gap: 18px 72px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0 auto;
+  max-width: 980px;
+}
+
+.faq-card {
+  align-items: flex-start;
+  background: var(--color-soft);
+  border-radius: 10px;
+  display: flex;
+  gap: 16px;
+  padding: 18px 22px;
+  text-align: left;
+}
+
+.faq-card i {
+  align-items: center;
+  background: var(--color-black);
+  border-radius: 50%;
+  color: var(--color-white);
+  display: inline-flex;
+  flex: 0 0 32px;
+  height: 32px;
+  justify-content: center;
+  margin-top: 3px;
+}
+
+.faq-card h3 {
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.faq-card p {
+  color: var(--color-black);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.testimoni-slider {
+  margin: 0 auto;
+  max-width: var(--container);
+}
+
+.testimoni-grid {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.testimoni-card {
+  background: var(--color-white);
+  border-radius: 10px;
+  box-shadow: var(--shadow-md);
+  padding: 24px 26px;
+  text-align: center;
+}
+
+.testimoni-card > i {
+  color: var(--color-black);
+  font-size: 2.3rem;
+}
+
+.testimoni-card h3 {
+  font-size: 0.92rem;
+  margin-top: 6px;
+}
+
+.testimoni-stars {
+  color: #facc15;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.testimoni-text {
+  color: var(--color-black);
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.testimoni-nav {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.testimoni-dot {
+  background: #dddddd;
+  border: 0;
+  border-radius: 3px;
+  cursor: pointer;
+  height: 14px;
+  padding: 0;
+  transition: background 0.2s ease;
+  width: 14px;
+}
+
+.testimoni-dot.active,
+.testimoni-dot:hover,
+.testimoni-dot:focus {
+  background: var(--color-primary);
+}
+
+.testimoni-prev,
+.testimoni-next {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--color-primary);
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 1.1rem;
+  padding: 4px 6px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.testimoni-prev:hover,
+.testimoni-prev:focus {
+  color: var(--color-primary-dark);
+  transform: translateX(-3px);
+}
+
+.testimoni-next:hover,
+.testimoni-next:focus {
+  color: var(--color-primary-dark);
+  transform: translateX(3px);
+}
+
+.testimoni-empty {
+  background: var(--color-white);
+  border-radius: 10px;
+  box-shadow: var(--shadow-md);
+  grid-column: 1 / -1;
+  padding: 34px 26px;
+  text-align: center;
+}
+
+.testimoni-empty i {
+  color: var(--color-primary);
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.testimoni-empty h3 {
+  color: var(--color-black);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.testimoni-empty p {
+  color: var(--color-gray);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* FORM TESTIMONI */
+.form-testimoni-card {
+  background: var(--color-soft);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  margin: 44px auto 0;
+  max-width: 900px;
+  padding: 30px;
+  text-align: left;
+}
+
+.form-testimoni-card h3 {
+  color: var(--color-black);
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.form-testimoni-card > p {
+  color: var(--color-gray);
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin: 8px auto 24px;
+  max-width: 560px;
+  text-align: center;
+}
+
+.form-testimoni {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-group {
+  display: grid;
+  gap: 8px;
+}
+
+.form-group-full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  color: var(--color-black);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.form-input {
+  background: var(--color-white);
+  border: 2px solid var(--color-line);
+  border-radius: 10px;
+  color: var(--color-black);
+  min-height: 46px;
+  padding: 10px 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+}
+
+.form-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.12);
+  outline: none;
+}
+
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-action {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  grid-column: 1 / -1;
+  justify-content: center;
+}
+
+.form-status {
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0;
+  min-height: 22px;
+  text-align: center;
+}
+
+.form-status[data-status='success'] {
+  color: #166534;
+}
+
+.form-status[data-status='error'] {
+  color: #991b1b;
+}
+
+.form-status[data-status='loading'] {
+  color: var(--color-primary);
+}

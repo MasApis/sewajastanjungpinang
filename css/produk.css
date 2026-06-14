@@ -1,0 +1,112 @@
+.produk-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 auto;
+  max-width: var(--container);
+}
+
+.produk-card {
+  background: var(--color-white);
+  border: 2px solid var(--color-black);
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  overflow: hidden;
+  transition: opacity 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.produk-card:not(.produk-card-sold):hover,
+.produk-card:not(.produk-card-sold):focus-within {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-5px);
+}
+
+.produk-card-sold {
+  background: #eee9e6;
+  border-color: #bcbcbc;
+  opacity: 0.8;
+}
+
+.produk-status {
+  background: var(--color-primary);
+  border-radius: 0 0 10px 10px;
+  color: var(--color-white);
+  font-size: 0.78rem;
+  font-weight: 800;
+  justify-self: center;
+  min-width: 126px;
+  padding: 4px 14px;
+}
+
+.produk-card-sold .produk-status {
+  background: #9f2c2c;
+}
+
+.produk-image {
+  aspect-ratio: 1 / 0.95;
+  padding: 16px 20px 8px;
+}
+
+.produk-image img {
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+.produk-body {
+  display: grid;
+  gap: 10px;
+  padding: 0 18px 18px;
+}
+
+.produk-card h3 {
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.produk-price {
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.produk-button {
+  background: var(--color-primary);
+  border: 0;
+  border-radius: 7px;
+  color: var(--color-white);
+  font-weight: 800;
+  padding: 11px 12px;
+  transition: background 0.2s ease;
+}
+
+.produk-button:hover,
+.produk-button:focus {
+  background: var(--color-primary-dark);
+}
+
+.produk-button:disabled {
+  background: #9a9a9a;
+  cursor: not-allowed;
+}
+
+.produk-page {
+  margin: 0 auto;
+  max-width: 1240px;
+  padding: 50px 30px;
+}
+
+.produk-page-header h1 {
+  color: var(--color-black);
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 3vw, 2.7rem);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.produk-grid-all {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daftar lengkap koleksi sewa jas, one set, dasi, dan sepatu di Sewa Jas Tanjungpinang." />
+  <meta name="theme-color" content="#B91C1C" />
+  <title>Semua Produk - Sewa Jas Tanjungpinang</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi halaman produk">
+      <a class="brand-link" href="index.html" aria-label="Sewa Jas Tanjungpinang halaman utama">
+        <img
+          class="brand-logo"
+          src="assets/images/logo.png"
+          alt="Logo Sewa Jas Tanjungpinang"
+        />
+      </a>
+      <a class="btn btn-outline btn-small" href="index.html">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Kembali
+      </a>
+    </nav>
+  </header>
+
+  <main class="produk-page" id="main-content">
+    <header class="produk-page-header">
+      <h1>Semua Produk</h1>
+    </header>
+    <section aria-label="Daftar semua produk">
+      <div class="produk-grid-all" id="produk-list-all" aria-live="polite" data-produk-list="all"></div>
+    </section>
+  </main>
+
+  <div class="modal-produk" id="modal-produk" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true" data-modal-produk>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel" tabindex="-1" data-modal-panel>
+      <header class="modal-header">
+        <h2 id="modal-title">Detail Produk</h2>
+        <button class="modal-close" type="button" aria-label="Tutup detail produk" data-modal-close>×</button>
+      </header>
+      <div class="modal-body">
+        <section class="modal-gallery" aria-label="Galeri produk">
+          <button class="modal-nav modal-nav-prev" type="button" aria-label="Gambar sebelumnya" data-gallery-prev>&#8249;</button>
+          <div class="modal-gallery-content">
+            <div class="modal-image" id="modal-image" data-modal-image></div>
+            <div class="modal-thumbs" id="modal-thumbs" data-modal-thumbs></div>
+          </div>
+          <button class="modal-nav modal-nav-next" type="button" aria-label="Gambar berikutnya" data-gallery-next>&#8250;</button>
+        </section>
+        <section class="modal-info" aria-label="Informasi produk">
+          <h3 id="modal-product-name" data-modal-name>-</h3>
+          <dl class="produk-meta">
+            <div><dt>Kategori</dt><dd data-modal-category>-</dd></div>
+            <div><dt>Harga</dt><dd id="modal-price" data-modal-price>-</dd></div>
+            <div><dt>Status</dt><dd><span class="status-badge" data-modal-status>-</span></dd></div>
+          </dl>
+          <hr />
+          <h4>Deskripsi Produk</h4>
+          <p data-modal-description>-</p>
+          <div class="modal-fields">
+            <label for="size-select">Ukuran
+              <select id="size-select" data-size-select></select>
+            </label>
+            <label for="color-select">Warna
+              <select id="color-select" data-color-select></select>
+            </label>
+          </div>
+          <button class="btn btn-primary btn-full" type="button" data-rent-button>Sewa Sekarang</button>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <a class="floating-whatsapp" href="https://wa.me/6283152347759" target="_blank" rel="noopener noreferrer" aria-label="Chat admin melalui WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <script src="js/data-produk.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/navbar-ui.js" defer></script>
+  <script src="js/modal-produk-ui.js" defer></script>
+  <script src="js/produk-ui.js" defer></script>
+  <script src="js/testimoni-ui.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
